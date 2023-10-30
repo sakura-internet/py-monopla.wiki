@@ -1,5 +1,3 @@
-# py_monopla/authモジュール
-
 # クラス
 ## SipfAuthクラス
 認証情報の保持と保持している認証情報からHTTPのAuthorizationヘッダで使用する値を生成します。
